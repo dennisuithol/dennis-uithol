@@ -1,15 +1,66 @@
 <!DOCTYPE html>
-<!-- Not final yet: remove the robots "noindex" meta tag once Dennis has approved the texts. -->
-<html lang="nl">
+<html lang="nl" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="robots" content="noindex">
-  <title>Dennis Uithol – Consultant Microsoft Teams &amp; Unified Communications</title>
-  <meta name="description" content="Dennis Uithol is Technical Consultant bij Rapid Circle en werkt met Microsoft Teams, Microsoft 365 en Azure.">
-  <script src="../assets/js/theme.js?v=20261222c"></script>
+  <title>Dennis Uithol | Consultant Microsoft Teams &amp; Direct Routing</title>
+  <meta name="description" content="Dennis Uithol is Technical Consultant bij Rapid Circle, gespecialiseerd in Microsoft Teams, Direct Routing, Microsoft 365 en Azure. Bekijk de ervaring.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Dennis Uithol">
+  <link rel="canonical" href="https://dennisuithol.github.io/nl/">
+  <link rel="alternate" hreflang="en" href="https://dennisuithol.github.io/">
+  <link rel="alternate" hreflang="nl" href="https://dennisuithol.github.io/nl/">
+  <link rel="alternate" hreflang="x-default" href="https://dennisuithol.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Dennis Uithol">
+  <meta property="og:title" content="Dennis Uithol – Consultant Microsoft Teams &amp; Direct Routing">
+  <meta property="og:description" content="Technical Consultant bij Rapid Circle. Van de telefoonlijn tot het gesprek in Teams.">
+  <meta property="og:url" content="https://dennisuithol.github.io/nl/">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:image" content="https://dennisuithol.github.io/assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dennis Uithol, Technical Consultant">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#040f17">
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+  <link rel="preload" as="image" href="../assets/images/profile.jpg" fetchpriority="high">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://dennisuithol.github.io/nl/#page",
+        "url": "https://dennisuithol.github.io/nl/",
+        "name": "Dennis Uithol",
+        "inLanguage": "nl",
+        "mainEntity": { "@id": "https://dennisuithol.github.io/#dennis" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://dennisuithol.github.io/#dennis",
+        "name": "Dennis Uithol",
+        "url": "https://dennisuithol.github.io/",
+        "image": "https://dennisuithol.github.io/assets/images/profile.jpg",
+        "jobTitle": "Technical Consultant",
+        "worksFor": { "@type": "Organization", "name": "Rapid Circle" },
+        "knowsAbout": ["Microsoft Teams", "Direct Routing", "Teams Phone", "Unified Communications", "Microsoft 365", "Microsoft Azure"],
+        "knowsLanguage": ["nl", "en"],
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Microsoft Certified: Azure Administrator Associate"
+        },
+        "sameAs": ["https://www.linkedin.com/in/dennis-uithol-a80426146/"]
+      }
+    ]
+  }
+  </script>
+  <script src="../assets/js/theme.js?v=20261222d"></script>
   <link rel="stylesheet" href="../assets/css/fonts.css">
-  <link rel="stylesheet" href="../assets/css/main.css?v=20261222c">
+  <link rel="stylesheet" href="../assets/css/main.css?v=20261222d">
 </head>
 <body>
   <svg class="sprite" aria-hidden="true">
@@ -45,8 +96,8 @@
       </nav>
       <button class="icon-btn" id="themeToggle" type="button" aria-label="Wissel tussen licht en donker"><svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg></button>
       <div class="lang-switch" role="group" aria-label="Taal">
-        <a href="../index.html" lang="en" aria-label="English">EN</a>
-        <a href="../nl/index.html" lang="nl" aria-label="Nederlands" aria-current="page">NL</a>
+        <a href="../" lang="en" aria-label="English">EN</a>
+        <a href="../nl/" lang="nl" aria-label="Nederlands" aria-current="page">NL</a>
       </div>
       <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
     </div>
@@ -65,14 +116,19 @@
             <a href="https://www.linkedin.com/in/dennis-uithol-a80426146/" class="btn btn-ghost" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span> LinkedIn</a>
           </div>
         </div>
-        <figure class="tile">
-          <img src="../assets/images/profile.jpg" alt="Dennis Uithol" width="800" height="800">
-          <figcaption aria-hidden="true">
-            <span class="call-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
-            <span class="call-text"><strong>Dennis Uithol</strong><small>Verbonden · <span id="callTimer">00:00</span></small></span>
-            <span class="wave"><i></i><i></i><i></i><i></i><i></i></span>
-          </figcaption>
-        </figure>
+        <!-- Three moving parts: the ring with the travelling light, the floating labels and the active call. -->
+        <div class="portrait">
+          <div class="orbit">
+            <span class="ring" aria-hidden="true"></span>
+            <div class="photo"><img src="../assets/images/profile.jpg" alt="Portret van Dennis Uithol, Technical Consultant bij Rapid Circle" width="800" height="800" fetchpriority="high"></div>
+            <ul class="tags" aria-hidden="true"><li><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg> Teams</li><li><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg> Direct Routing</li><li><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg> Azure</li></ul>
+            <div class="call" aria-hidden="true">
+              <span class="call-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
+              <span class="call-text"><strong>Dennis Uithol</strong><small>Verbonden · <span id="callTimer">00:00</span></small></span>
+              <span class="wave"><i></i><i></i><i></i><i></i><i></i></span>
+            </div>
+          </div>
+        </div>
         <ul class="stats" aria-label="Kerncijfers">
           <li><strong>5+</strong> <span>jaar in UC</span></li>
           <li><strong>3+</strong> <span>jaar bij Rapid Circle</span></li>
@@ -170,6 +226,6 @@
     <a href="#top" aria-label="Start"></a><a href="#about" aria-label="Over mij"></a><a href="#calling" aria-label="Direct Routing"></a><a href="#help" aria-label="Vragen"></a><a href="#experience" aria-label="Ervaring"></a><a href="#certifications" aria-label="Certificeringen"></a>
   </nav>
   <button class="next" id="next" type="button" aria-label="Volgend scherm"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></button>
-  <script src="../assets/js/main.js?v=20261222c"></script>
+  <script src="../assets/js/main.js?v=20261222d"></script>
 </body>
 </html>

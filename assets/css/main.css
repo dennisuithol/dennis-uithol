@@ -68,7 +68,7 @@ h3 { line-height: 1.25; letter-spacing: -0.01em; }
 [data-screen="5"] .backdrop i + i { transform: translate(30vw, 46vh); }
 
 /* ---------- Screens ---------- */
-.screen { min-height: 100vh; min-height: 100dvh; display: flex; padding: calc(var(--nav-h) + 0.5rem) 0 4.25rem; }
+.screen { min-height: 100vh; min-height: 100dvh; overflow-x: clip; display: flex; padding: calc(var(--nav-h) + 0.5rem) 0 4.25rem; }
 .screen > .container { display: flex; flex-direction: column; justify-content: center; }
 @media (min-height: 540px) {
   html { scroll-snap-type: y mandatory; }
@@ -127,10 +127,23 @@ h1 span { display: block; width: fit-content; padding-right: 0.06em; }
 .rotator { display: inline-block; font-weight: 600; color: var(--signal); white-space: nowrap; transition: opacity 0.3s, transform 0.3s; }
 .rotator.out { opacity: 0; transform: translateY(8px); }
 .actions { display: flex; gap: 0.8rem; margin-top: clamp(1.2rem, 4vh, 2.4rem); }
-/* the photo is a video call window */
-.tile { position: relative; justify-self: end; height: 100%; max-height: 36rem; width: 100%; max-width: 29rem; border-radius: 2.25rem; overflow: hidden; background: #0a1822; box-shadow: 0 0 0 1px var(--glass-line), 0 40px 110px rgba(10, 80, 190, 0.45); }
-.tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 48% 30%; }
-.tile figcaption { position: absolute; left: 1rem; right: 1rem; bottom: 1rem; display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 1.1rem 0.7rem 0.7rem; border-radius: 1.4rem; color: #fff; background: rgba(5, 20, 31, 0.72); border: 1px solid rgba(255, 255, 255, 0.16); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+/* round portrait with a gradient edge; .orbit is the largest square that fits */
+.portrait { container-type: size; align-self: stretch; display: grid; place-items: center; min-height: 0; }
+.orbit { position: relative; width: min(30rem, 90cqw, 96cqh); aspect-ratio: 1; }
+.ring { position: absolute; inset: 0; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--accent) 42%, transparent); animation: spin 16s linear infinite; }
+.ring::before { content: ""; position: absolute; inset: -2px; border-radius: 50%; padding: 3px; background: conic-gradient(transparent 62%, var(--signal)); -webkit-mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
+.ring::after { content: ""; position: absolute; left: 50%; top: 0; width: 13px; height: 13px; margin: -7px; border-radius: 50%; background: var(--signal); box-shadow: 0 0 26px 6px color-mix(in srgb, var(--signal) 65%, transparent); }
+@keyframes spin { to { rotate: 360deg; } }
+.photo { position: absolute; inset: 12.5%; padding: 5px; border-radius: 50%; background: linear-gradient(140deg, #83ebf9, #3b82f6 55%, #7c5cff); box-shadow: 0 0 0 9px color-mix(in srgb, var(--accent) 13%, transparent), 0 34px 100px rgba(20, 100, 220, 0.5); }
+.photo::after { content: ""; position: absolute; inset: 5px; border-radius: 50%; background: radial-gradient(circle at 78% 22%, rgba(70, 160, 255, 0.5), transparent 52%), linear-gradient(transparent 58%, rgba(4, 22, 40, 0.5)); box-shadow: inset 0 0 0 4px var(--bg); }
+.photo img { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; filter: contrast(1.05) saturate(0.92); }
+.tags li { position: absolute; display: flex; align-items: center; gap: 0.5rem; padding: 0.6rem 1rem; border-radius: 999px; white-space: nowrap; font-size: 0.92rem; font-weight: 600; line-height: 1.2; color: var(--ink); background: color-mix(in srgb, var(--bg) 82%, var(--accent)); border: 1px solid var(--glass-line); box-shadow: 0 14px 34px rgba(0, 20, 50, 0.28); animation: float 6s ease-in-out infinite; }
+.tags .icon { color: var(--accent); }
+.tags li:nth-child(1) { right: 2%; top: 11%; }
+.tags li:nth-child(2) { left: -8%; top: 19%; animation-delay: -2s; }
+.tags li:nth-child(3) { right: -7%; top: 58%; animation-delay: -4s; }
+@keyframes float { 50% { transform: translateY(-10px); } }
+.call { position: absolute; left: 50%; bottom: 1%; translate: -50% 0; display: flex; align-items: center; gap: 0.8rem; min-width: 17rem; padding: 0.6rem 1.2rem 0.6rem 0.6rem; border-radius: 1.4rem; white-space: nowrap; color: #fff; background: rgba(5, 22, 35, 0.86); border: 1px solid rgba(255, 255, 255, 0.18); box-shadow: 0 20px 50px rgba(0, 15, 35, 0.45); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
 .call-icon { display: grid; place-items: center; flex: none; width: 2.7rem; height: 2.7rem; border-radius: 1rem; background: #15803d; }
 .call-text { margin-right: auto; }
 .call-text strong { display: block; font: 800 1rem/1.3 var(--font-head); }
@@ -219,6 +232,12 @@ footer { margin-top: clamp(0.8rem, 3vh, 2rem); font-size: 0.92rem; }
   .nav-links a { padding: 0.8rem 1rem; font-size: 1.05rem; }
   .about > .container, .help > .container { gap: 2.5rem; }
 }
+/* upright tablets: portrait above the name, as on phones */
+@media (min-width: 761px) and (max-width: 1080px) and (orientation: portrait) {
+  .hero > .container { display: flex; align-items: stretch; gap: 2.5rem; }
+  .portrait { order: -1; flex: 1 1 0; }
+  .orbit { width: min(34rem, 88cqw, 96cqh); }
+}
 @media (max-width: 760px) {
   :root { --nav-h: 4rem; }
   body { font-size: 1rem; }
@@ -236,9 +255,13 @@ footer { margin-top: clamp(0.8rem, 3vh, 2rem); font-size: 0.92rem; }
 
   /* the photo takes whatever height the text leaves over */
   .hero > .container { display: flex; align-items: stretch; gap: clamp(0.8rem, 2.2vh, 1.4rem); }
-  .tile { order: -1; flex: 1 1 0; min-height: 9rem; max-height: none; max-width: none; border-radius: 1.6rem; }
-  .tile img { object-position: 50% 22%; }
-  .tile figcaption { left: 0.6rem; right: 0.6rem; bottom: 0.6rem; padding: 0.45rem 0.8rem 0.45rem 0.45rem; border-radius: 1.1rem; }
+  .portrait { order: -1; flex: 1 1 0; min-height: 10rem; }
+  .orbit { width: min(24rem, 88cqw, 97cqh); }
+  .tags li { padding: 0.45rem 0.75rem; font-size: 0.8rem; }
+  .tags li:nth-child(1) { right: 0; top: 8%; }
+  .tags li:nth-child(2) { left: -5%; }
+  .tags li:nth-child(3) { right: -5%; }
+  .call { min-width: 14.5rem; padding: 0.45rem 0.9rem 0.45rem 0.45rem; border-radius: 1.15rem; }
   .call-icon { width: 2.3rem; height: 2.3rem; border-radius: 0.8rem; }
   .role { font-size: 0.95rem; }
   h1 { font-size: clamp(2.5rem, min(14vw, 8.4vh), 4.4rem); margin: 0.5rem 0 0.6rem -0.03em; }
@@ -291,7 +314,6 @@ footer { margin-top: clamp(0.8rem, 3vh, 2rem); font-size: 0.92rem; }
   .skills p, .role { display: none; }
   h1 { font-size: min(11.5vw, 2.7rem); }
   h1 span { display: inline; }
-  .tile img { object-position: 50% 14%; }
   .about-text > p { font-size: 0.97rem; line-height: 1.5; }
   .faq summary { padding: 0.7rem 0; font-size: 1rem; }
   .faq p { padding-bottom: 0.8rem; line-height: 1.45; }
@@ -311,9 +333,17 @@ footer { margin-top: clamp(0.8rem, 3vh, 2rem); font-size: 0.92rem; }
   .screen { padding-bottom: 2.9rem; }
   .certs { padding-bottom: 0.6rem; }
   .screen h2 { font-size: 1.45rem; }
-  /* keep the face clear: no call bar over the photo */
-  .tile figcaption { display: none; }
-  .tile img { object-position: 50% 12%; }
+  /* little height for the photo: smaller call bar, half below the circle, so the face stays clear */
+  .orbit { width: min(24rem, 88cqw, 100cqh - 1.2rem); translate: 0 -0.6rem; }
+  .photo { inset: 6%; }
+  .call { bottom: -1.2rem; min-width: 0; padding: 0.3rem 0.8rem 0.3rem 0.3rem; }
+  .call-icon { width: 1.9rem; height: 1.9rem; }
+  .call-text strong { font-size: 0.85rem; }
+  .call-text small { font-size: 0.75rem; }
+  .wave { height: 1.2rem; }
+  .tags li:nth-child(1) { right: -26%; }
+  .tags li:nth-child(2) { left: -46%; top: 24%; }
+  .tags li:nth-child(3) { right: -30%; }
   .about-text > p { font-size: 0.9rem; }
   .skills li { padding: 0.55rem 0.9rem; }
   .icon-btn { width: 2.5rem; height: 2.5rem; }
