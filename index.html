@@ -1,16 +1,67 @@
 <!DOCTYPE html>
-<!-- DRAFT: remove class="draft" below to hide all yellow markers and placeholder blocks.
-     Before going live, also remove the robots "noindex" meta tag. -->
-<html lang="en" class="draft">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <title>Dennis Uithol – Microsoft Teams &amp; Unified Communications consultant</title>
-  <meta name="description" content="Dennis Uithol is a Technical Consultant at Rapid Circle, working with Microsoft Teams, Microsoft 365 and Azure.">
-  <script src="./assets/js/theme.js?v=20261222"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dennis Uithol | Microsoft Teams &amp; Direct Routing consultant</title>
+  <meta name="description" content="Dennis Uithol is a Technical Consultant at Rapid Circle, specialised in Microsoft Teams, Direct Routing, Microsoft 365 and Azure. See his experience.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Dennis Uithol">
+  <link rel="canonical" href="https://dennisuithol.github.io/">
+  <link rel="alternate" hreflang="en" href="https://dennisuithol.github.io/">
+  <link rel="alternate" hreflang="nl" href="https://dennisuithol.github.io/nl/">
+  <link rel="alternate" hreflang="x-default" href="https://dennisuithol.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Dennis Uithol">
+  <meta property="og:title" content="Dennis Uithol – Microsoft Teams Calling consultant">
+  <meta property="og:description" content="Technical Consultant at Rapid Circle. Helps organisations with calling in Microsoft Teams, using Direct Routing, Microsoft 365 and Azure.">
+  <meta property="og:url" content="https://dennisuithol.github.io/">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:image" content="https://dennisuithol.github.io/assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Portrait of Dennis Uithol, Technical Consultant for Microsoft Teams Calling">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#040f17">
+  <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/images/apple-touch-icon.png">
+  <link rel="preload" as="image" href="./assets/images/profile.jpg" fetchpriority="high">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://dennisuithol.github.io/#page",
+        "url": "https://dennisuithol.github.io/",
+        "name": "Dennis Uithol",
+        "inLanguage": "en",
+        "mainEntity": { "@id": "https://dennisuithol.github.io/#dennis" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://dennisuithol.github.io/#dennis",
+        "name": "Dennis Uithol",
+        "url": "https://dennisuithol.github.io/",
+        "image": "https://dennisuithol.github.io/assets/images/profile.jpg",
+        "jobTitle": "Technical Consultant",
+        "worksFor": { "@type": "Organization", "name": "Rapid Circle" },
+        "knowsAbout": ["Microsoft Teams", "Direct Routing", "Teams Phone", "Unified Communications", "Microsoft 365", "Microsoft Azure"],
+        "knowsLanguage": ["nl", "en"],
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Microsoft Certified: Azure Administrator Associate"
+        },
+        "sameAs": ["https://www.linkedin.com/in/dennisuithol"]
+      }
+    ]
+  }
+  </script>
+  <script src="./assets/js/theme.js?v=20261222d"></script>
   <link rel="stylesheet" href="./assets/css/fonts.css">
-  <link rel="stylesheet" href="./assets/css/main.css?v=20261222">
+  <link rel="stylesheet" href="./assets/css/main.css?v=20261222d">
 </head>
 <body>
   <svg class="sprite" aria-hidden="true">
@@ -29,105 +80,84 @@
     <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></symbol>
     <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
   </svg>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="backdrop" aria-hidden="true"><i></i><i></i></div>
 
   <header class="nav" id="nav">
     <div class="container nav-inner">
       <a href="#top" class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Dennis Uithol</a>
       <nav class="nav-links" id="navLinks" aria-label="Main">
         <a href="#about">About</a>
-        <a href="#help">How I can help</a>
+        <a href="#calling">Direct Routing</a>
+        <a href="#help">Questions</a>
         <a href="#experience">Experience</a>
         <a href="#certifications">Certifications</a>
       </nav>
       <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch between light and dark"><svg class="icon moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="icon sun" aria-hidden="true"><use href="#i-sun"/></svg></button>
       <div class="lang-switch" role="group" aria-label="Language">
-        <a href="./index.html" lang="en" aria-label="English" aria-current="page">EN</a>
-        <a href="./nl/index.html" lang="nl" aria-label="Nederlands">NL</a>
+        <a href="./" lang="en" aria-label="English" aria-current="page">EN</a>
+        <a href="./nl/" lang="nl" aria-label="Nederlands">NL</a>
       </div>
       <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
     </div>
   </header>
 
+  <!-- Every .screen is exactly one viewport high; scrolling moves one screen at a time (assets/js/main.js). -->
   <main id="main">
-    <section class="hero" id="top">
-      <div class="container hero-inner">
-        <div>
-          <span class="eyebrow">Technical Consultant at Rapid Circle</span>
-          <h1>Hi, I'm <span>Dennis Uithol</span></h1>
-          <p class="hero-lead">I help organisations with <span class="rotator" id="rotator">Microsoft Teams</span></p>
-          <p class="hero-sub">Consultant in Unified Communications, from the phone line to the Teams call.</p>
-          <div class="hero-actions">
-            <a href="#experience" class="btn btn-primary">View my experience <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            <a href="https://www.linkedin.com/in/dennis-uithol-a80426146/" class="btn btn-ghost" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span> Connect on LinkedIn</a>
-          </div>
-        </div>
-        <div class="orbit">
-          <span class="ring"></span><span class="ring ring-in"></span>
-          <img class="photo" src="./assets/images/profile.jpg" alt="Dennis Uithol" width="800" height="800">
-          <div class="sats" aria-hidden="true">
-            <span class="sat sat-teams"><b><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg> Teams</b></span>
-            <span class="sat sat-azure"><b><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg> Azure</b></span>
-            <span class="sat sat-routing"><b><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg> Direct Routing</b></span>
-            <span class="sat sat-m365"><b><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg> Microsoft 365</b></span>
-          </div>
-          <div class="call" aria-hidden="true">
-            <span class="call-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
-            <span><strong>Dennis Uithol</strong><small>Connected · <span id="callTimer">00:00</span></small></span>
-            <span class="wave"><i></i><i></i><i></i><i></i><i></i></span>
-          </div>
-        </div>
-      </div>
+    <section class="screen hero" id="top">
       <div class="container">
+        <div class="hero-text">
+          <p class="role">Technical Consultant at Rapid Circle</p>
+          <h1>Dennis <span>Uithol</span></h1>
+          <p class="lead">I help organisations with <span class="rotator" id="rotator">Microsoft Teams</span></p>
+          <div class="actions">
+            <a href="#about" class="btn btn-primary">Meet Dennis <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a href="https://www.linkedin.com/in/dennisuithol" class="btn btn-ghost" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span> LinkedIn</a>
+          </div>
+        </div>
+        <!-- Three moving parts: the ring with the travelling light, the floating labels and the active call. -->
+        <div class="portrait">
+          <div class="orbit">
+            <span class="ring" aria-hidden="true"></span>
+            <div class="photo"><img src="./assets/images/profile.jpg" alt="Portrait of Dennis Uithol, Technical Consultant at Rapid Circle" width="800" height="800" fetchpriority="high"></div>
+            <ul class="tags" aria-hidden="true"><li><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg> Teams</li><li><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg> Direct Routing</li><li><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg> Azure</li></ul>
+            <div class="call" aria-hidden="true">
+              <span class="call-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
+              <span class="call-text"><strong>Dennis Uithol</strong><small>Connected · <span id="callTimer">00:00</span></small></span>
+              <span class="wave"><i></i><i></i><i></i><i></i><i></i></span>
+            </div>
+          </div>
+        </div>
         <ul class="stats" aria-label="Key figures">
-          <li><strong>5+</strong><span>years in Unified Communications</span></li>
-          <li><strong>3+</strong><span>years at Rapid Circle</span></li>
-          <li><strong>5</strong><span>IT certifications</span></li>
+          <li><strong>5+</strong> <span>years in UC</span></li>
+          <li><strong>3+</strong> <span>years at Rapid Circle</span></li>
+          <li><strong>5</strong> <span>IT certifications</span></li>
         </ul>
       </div>
     </section>
 
-    <section class="section" id="about">
-      <div class="container bento">
-        <div class="card about-card">
-          <h2 class="section-title">From service desk to Teams consultant</h2>
-          <p>I am a Technical Consultant at Rapid Circle, working with Microsoft Teams, Microsoft 365 and Azure.</p>
-          <p>In 2021 I started on the service desk at Missing Piece. Within a year I was a consultant in Unified Communications there.</p>
-          <ul class="about-meta">
-            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Randstad</li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg> Dutch and English</li>
-          </ul>
+    <section class="screen about" id="about">
+      <div class="container">
+        <div class="about-text">
+          <h2>From service desk to <em>Teams consultant</em></h2>
+          <p>In 2021 I started on the service desk at Missing Piece. Within a year I was a consultant in Unified Communications there. Today I work as a Technical Consultant at Rapid Circle.</p>
+          <ul class="meta"><li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Randstad</li><li><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg> Dutch and English</li></ul>
         </div>
-          <article class="card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span>
-            <h3>Microsoft Teams</h3>
-            <p>Meeting, chatting and calling in one place.</p>
-          </article>
-          <article class="card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span>
-            <h3>Direct Routing</h3>
-            <p>Your own telephony, connected to Teams.</p>
-          </article>
-          <article class="card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span>
-            <h3>Microsoft 365</h3>
-            <p>The workplace your people use every day.</p>
-          </article>
-          <article class="card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg></span>
-            <h3>Microsoft Azure</h3>
-            <p>Administration of the cloud platform.</p>
-          </article>
+        <ul class="skills">
+          <li class="glass"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><h3>Microsoft Teams</h3><p>Meeting, chatting and calling in one place.</p></li>
+          <li class="glass"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg><h3>Direct Routing</h3><p>Your own telephony, connected to Teams.</p></li>
+          <li class="glass"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg><h3>Microsoft 365</h3><p>The workplace your people use every day.</p></li>
+          <li class="glass"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg><h3>Microsoft Azure</h3><p>Administration of the cloud platform.</p></li>
+        </ul>
       </div>
     </section>
 
-    <section class="section path-section" id="calling">
+    <section class="screen calling" id="calling">
       <div class="container">
-        <div class="section-head">
-          <h2 class="section-title">How a call reaches Teams</h2>
-          <p class="section-sub">Direct Routing in four steps, from the phone network to your headset.</p>
-        </div>
+        <h2>How a call <em>reaches Teams</em></h2>
+        <p class="sub">Direct Routing in four steps.</p>
         <ol class="path">
           <li><span class="node"><svg class="icon" aria-hidden="true"><use href="#i-tower"/></svg></span><h3>Phone network</h3><p>Your provider supplies the numbers and the calls.</p></li>
           <li><span class="node"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Session border controller</h3><p>Connects your provider to Teams and secures the traffic.</p></li>
@@ -137,103 +167,66 @@
       </div>
     </section>
 
-    <section class="section" id="help">
+    <section class="screen help" id="help">
       <div class="container">
-        <div class="section-head">
-          <h2 class="section-title">Recognise one of these questions?</h2>
-          <span class="todo">Proposal: Dennis to confirm these topics</span>
-        </div>
-        <div class="help-grid">
-          <article class="card help-card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
-            <div><h3>“We want to call from Teams. Where do we start?”</h3><p>With your current numbers, contracts and call flows. Those determine which way of calling fits.</p></div>
-          </article>
-          <article class="card help-card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span>
-            <div><h3>“Can we keep our current telephony provider?”</h3><p>Often you can. With Direct Routing you connect an existing provider to Teams.</p></div>
-          </article>
-          <article class="card help-card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span>
-            <div><h3>“Is our Microsoft 365 set up properly?”</h3><p>A look at the current setup shows what is right and what needs attention first.</p></div>
-          </article>
-          <article class="card help-card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg></span>
-            <div><h3>“Who keeps our Azure environment in order?”</h3><p>Clear administration of users, access and resources keeps it manageable.</p></div>
-          </article>
+        <h2>Recognise one of <em>these questions?</em></h2>
+        <div class="faq">
+          <details name="faq" open>
+            <summary>We want to call from Teams. Where do we start?<span class="plus" aria-hidden="true"></span></summary>
+            <p>With your current numbers, contracts and call flows. Those determine which way of calling fits.</p>
+          </details>
+          <details name="faq">
+            <summary>Can we keep our current telephony provider?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Often you can. With Direct Routing you connect an existing provider to Teams.</p>
+          </details>
+          <details name="faq">
+            <summary>Is our Microsoft 365 set up properly?<span class="plus" aria-hidden="true"></span></summary>
+            <p>A look at the current setup shows what is right and what needs attention first.</p>
+          </details>
+          <details name="faq">
+            <summary>Who keeps our Azure environment in order?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Clear administration of users, access and resources keeps it manageable.</p>
+          </details>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="experience">
-      <div class="container split">
-        <div class="split-head">
-          <h2 class="section-title">Experience in IT</h2>
-          <p class="section-sub">From service desk to consultancy, since 2021.</p>
-          <span class="todo">To add: one or two sentences per role</span>
-          <a href="https://www.linkedin.com/in/dennis-uithol-a80426146/" class="btn btn-outline" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span> Full profile on LinkedIn</a>
-        </div>
+    <section class="screen experience" id="experience">
+      <div class="container">
+        <h2>Growing <em>in IT</em></h2>
         <ol class="jobs">
-          <li class="job job-current">
-            <span class="job-period">Mar 2023 – present</span>
-            <div><h3>Technical Consultant</h3><p>Rapid Circle</p></div>
-          </li>
-          <li class="job">
-            <span class="job-period">Nov 2021 – Feb 2023</span>
-            <div><h3>Technical Consultant Unified Communications</h3><p>Missing Piece</p></div>
-          </li>
-          <li class="job">
-            <span class="job-period">Jan 2021 – Nov 2021</span>
-            <div><h3>Servicedesk Consultant</h3><p>Missing Piece</p></div>
-          </li>
+          <li class="glass"><span class="period">Jan 2021 – Nov 2021</span><h3>Servicedesk Consultant</h3><p>Missing Piece</p></li>
+          <li class="glass"><span class="period">Nov 2021 – Feb 2023</span><h3>Technical Consultant Unified Communications</h3><p>Missing Piece</p></li>
+          <li class="glass now"><span class="period">Mar 2023 – present</span><h3>Technical Consultant</h3><p>Rapid Circle</p></li>
         </ol>
       </div>
     </section>
 
-    <section class="section draft-only" id="recommendations">
+    <section class="screen certs" id="certifications">
       <div class="container">
-        <div class="section-head"><h2 class="section-title">What colleagues say</h2></div>
-        <div class="placeholder">
-          <span class="todo">Still empty</span>
-          <p>This block disappears from the final version unless Dennis supplies recommendations.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="certifications">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title">Certifications</h2>
-          <span class="todo">To add: badges and verification links</span>
-        </div>
-        <div class="certs">
-          <div class="cert-main">
-            <span class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg></span>
-            <div><p>Microsoft Certified</p><h3>Azure Administrator Associate</h3></div>
-          </div>
+        <h2>Certified <em>and ready to talk</em></h2>
+        <div class="cert-grid">
+          <div class="cert-main"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg><div><p>Microsoft Certified</p><h3>Azure Administrator Associate</h3></div></div>
           <ul class="cert-list">
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><h3>Direct Routing – Live Platform for Microsoft Teams Fundamentals</h3></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><h3>Live Platform for Sales Fundamentals</h3></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><h3>2025 Voca Sales Certification</h3></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><h3>2025 Core Solutions Sales Certification</h3></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Direct Routing – Live Platform for Microsoft Teams Fundamentals</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Live Platform for Sales Fundamentals</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>2025 Voca Sales Certification</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>2025 Core Solutions Sales Certification</li>
           </ul>
         </div>
-        <div class="contact-card">
-          <div>
-            <h2>Have a question about Teams or calling?</h2>
-            <p>Send me a message on LinkedIn.</p>
-          </div>
-          <a href="https://www.linkedin.com/in/dennis-uithol-a80426146/" class="btn btn-light" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span> Message me</a>
+        <div class="contact glass">
+          <h3>Have a question about Teams or calling?</h3>
+          <a href="https://www.linkedin.com/in/dennisuithol" class="btn btn-primary" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span> Message me</a>
         </div>
+        <footer>© <span id="year">2026</span> Dennis Uithol</footer>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p>© <span id="year">2026</span> Dennis Uithol</p>
-      <a href="https://www.linkedin.com/in/dennis-uithol-a80426146/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    </div>
-  </footer>
-  <script src="./assets/js/main.js?v=20261222"></script>
+  <nav class="dots" id="dots" aria-label="Screens">
+    <a href="#top" aria-label="Start"></a><a href="#about" aria-label="About"></a><a href="#calling" aria-label="Direct Routing"></a><a href="#help" aria-label="Questions"></a><a href="#experience" aria-label="Experience"></a><a href="#certifications" aria-label="Certifications"></a>
+  </nav>
+  <button class="next" id="next" type="button" aria-label="Next screen"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></button>
+  <script src="./assets/js/main.js?v=20261222d"></script>
 </body>
 </html>
