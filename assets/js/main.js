@@ -6,7 +6,7 @@
   document.getElementById('themeToggle').addEventListener('click', () => {
     const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
     root.dataset.theme = next;
-    try { localStorage.setItem('theme', next); } catch (e) { /* storage unavailable */ }
+    try { localStorage.setItem('dennis-uithol-theme', next); } catch (e) { /* storage unavailable */ }
   });
 
   const setMenu = (open) => {

@@ -45,6 +45,7 @@ p { text-wrap: pretty; }
 .icon { width: 1.2em; height: 1.2em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .in { font-family: var(--font-head); font-weight: 800; line-height: 1; }
 .container { width: min(1180px, 100% - 3rem); margin-inline: auto; }
+.sprite { display: none; }
 .skip-link { position: absolute; left: 1rem; top: -5rem; z-index: 200; background: var(--surface); color: var(--ink); padding: 0.6rem 1rem; border-radius: 0.6rem; }
 .skip-link:focus { top: 1rem; }
 
@@ -110,6 +111,10 @@ html:not(.draft) .draft-only { display: none; }
 .sats { position: absolute; inset: 0; }
 .sat { position: absolute; left: 50%; top: 50%; width: 0; height: 0; transform: rotate(var(--a)) translateX(50cqw) rotate(calc(-1 * var(--a))); }
 .sat b { position: absolute; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.55rem 0.9rem; border-radius: 999px; white-space: nowrap; font: 600 0.88rem/1.2 var(--font-body); color: #eaf8fc; background: #0d2c3d; border: 1px solid rgba(123, 231, 247, 0.35); box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35); animation: bob 6s ease-in-out infinite; }
+.sat-teams { --a: -48deg; }
+.sat-azure { --a: 14deg; }
+.sat-routing { --a: 160deg; }
+.sat-m365 { --a: -135deg; }
 .sat .icon { color: #5bd6ef; }
 .sat:nth-child(even) b { animation-delay: -3s; }
 @keyframes bob { 50% { translate: 0 -7px; } }
