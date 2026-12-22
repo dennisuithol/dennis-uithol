@@ -1,16 +1,15 @@
 <!DOCTYPE html>
-<!-- DRAFT: remove class="draft" below to hide all yellow markers and placeholder blocks.
-     Before going live, also remove the robots "noindex" meta tag. -->
-<html lang="nl" class="draft">
+<!-- Not final yet: remove the robots "noindex" meta tag once Dennis has approved the texts. -->
+<html lang="nl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex">
   <title>Dennis Uithol – Consultant Microsoft Teams &amp; Unified Communications</title>
   <meta name="description" content="Dennis Uithol is Technical Consultant bij Rapid Circle en werkt met Microsoft Teams, Microsoft 365 en Azure.">
-  <script src="../assets/js/theme.js?v=20261222"></script>
+  <script src="../assets/js/theme.js?v=20261222c"></script>
   <link rel="stylesheet" href="../assets/css/fonts.css">
-  <link rel="stylesheet" href="../assets/css/main.css?v=20261222">
+  <link rel="stylesheet" href="../assets/css/main.css?v=20261222c">
 </head>
 <body>
   <svg class="sprite" aria-hidden="true">
@@ -29,15 +28,18 @@
     <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></symbol>
     <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
   </svg>
   <a class="skip-link" href="#main">Naar de inhoud</a>
+  <div class="backdrop" aria-hidden="true"><i></i><i></i></div>
 
   <header class="nav" id="nav">
     <div class="container nav-inner">
       <a href="#top" class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Dennis Uithol</a>
       <nav class="nav-links" id="navLinks" aria-label="Hoofdmenu">
         <a href="#about">Over mij</a>
-        <a href="#help">Wat ik doe</a>
+        <a href="#calling">Direct Routing</a>
+        <a href="#help">Vragen</a>
         <a href="#experience">Ervaring</a>
         <a href="#certifications">Certificeringen</a>
       </nav>
@@ -50,84 +52,55 @@
     </div>
   </header>
 
+  <!-- Every .screen is exactly one viewport high; scrolling moves one screen at a time (assets/js/main.js). -->
   <main id="main">
-    <section class="hero" id="top">
-      <div class="container hero-inner">
-        <div>
-          <span class="eyebrow">Technical Consultant bij Rapid Circle</span>
-          <h1>Hoi, ik ben <span>Dennis Uithol</span></h1>
-          <p class="hero-lead">Ik help organisaties met <span class="rotator" id="rotator">Microsoft Teams</span></p>
-          <p class="hero-sub">Consultant Unified Communications, van de telefoonlijn tot het gesprek in Teams.</p>
-          <div class="hero-actions">
-            <a href="#experience" class="btn btn-primary">Bekijk mijn ervaring <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            <a href="https://www.linkedin.com/in/dennis-uithol-a80426146/" class="btn btn-ghost" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span> Verbind op LinkedIn</a>
-          </div>
-        </div>
-        <div class="orbit">
-          <span class="ring"></span><span class="ring ring-in"></span>
-          <img class="photo" src="../assets/images/profile.jpg" alt="Dennis Uithol" width="800" height="800">
-          <div class="sats" aria-hidden="true">
-            <span class="sat sat-teams"><b><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg> Teams</b></span>
-            <span class="sat sat-azure"><b><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg> Azure</b></span>
-            <span class="sat sat-routing"><b><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg> Direct Routing</b></span>
-            <span class="sat sat-m365"><b><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg> Microsoft 365</b></span>
-          </div>
-          <div class="call" aria-hidden="true">
-            <span class="call-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
-            <span><strong>Dennis Uithol</strong><small>Verbonden · <span id="callTimer">00:00</span></small></span>
-            <span class="wave"><i></i><i></i><i></i><i></i><i></i></span>
-          </div>
-        </div>
-      </div>
+    <section class="screen hero" id="top">
       <div class="container">
+        <div class="hero-text">
+          <p class="role">Technical Consultant bij Rapid Circle</p>
+          <h1>Dennis <span>Uithol</span></h1>
+          <p class="lead">Ik help organisaties met <span class="rotator" id="rotator">Microsoft Teams</span></p>
+          <div class="actions">
+            <a href="#about" class="btn btn-primary">Maak kennis <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a href="https://www.linkedin.com/in/dennis-uithol-a80426146/" class="btn btn-ghost" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span> LinkedIn</a>
+          </div>
+        </div>
+        <figure class="tile">
+          <img src="../assets/images/profile.jpg" alt="Dennis Uithol" width="800" height="800">
+          <figcaption aria-hidden="true">
+            <span class="call-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
+            <span class="call-text"><strong>Dennis Uithol</strong><small>Verbonden · <span id="callTimer">00:00</span></small></span>
+            <span class="wave"><i></i><i></i><i></i><i></i><i></i></span>
+          </figcaption>
+        </figure>
         <ul class="stats" aria-label="Kerncijfers">
-          <li><strong>5+</strong><span>jaar in Unified Communications</span></li>
-          <li><strong>3+</strong><span>jaar bij Rapid Circle</span></li>
-          <li><strong>5</strong><span>IT-certificeringen</span></li>
+          <li><strong>5+</strong> <span>jaar in UC</span></li>
+          <li><strong>3+</strong> <span>jaar bij Rapid Circle</span></li>
+          <li><strong>5</strong> <span>IT-certificeringen</span></li>
         </ul>
       </div>
     </section>
 
-    <section class="section" id="about">
-      <div class="container bento">
-        <div class="card about-card">
-          <h2 class="section-title">Van servicedesk naar Teams-consultant</h2>
-          <p>Ik ben Technical Consultant bij Rapid Circle en werk met Microsoft Teams, Microsoft 365 en Azure.</p>
-          <p>In 2021 begon ik op de servicedesk van Missing Piece. Binnen een jaar was ik daar consultant Unified Communications.</p>
-          <ul class="about-meta">
-            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Randstad</li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg> Nederlands en Engels</li>
-          </ul>
+    <section class="screen about" id="about">
+      <div class="container">
+        <div class="about-text">
+          <h2>Van servicedesk naar <em>Teams-consultant</em></h2>
+          <p>In 2021 begon ik op de servicedesk van Missing Piece. Binnen een jaar was ik daar consultant Unified Communications. Nu ben ik Technical Consultant bij Rapid Circle.</p>
+          <ul class="meta"><li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Randstad</li><li><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg> Nederlands en Engels</li></ul>
         </div>
-          <article class="card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span>
-            <h3>Microsoft Teams</h3>
-            <p>Vergaderen, chatten en bellen op één plek.</p>
-          </article>
-          <article class="card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span>
-            <h3>Direct Routing</h3>
-            <p>Je eigen telefonie, gekoppeld aan Teams.</p>
-          </article>
-          <article class="card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span>
-            <h3>Microsoft 365</h3>
-            <p>De werkplek die je mensen elke dag gebruiken.</p>
-          </article>
-          <article class="card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg></span>
-            <h3>Microsoft Azure</h3>
-            <p>Beheer van het cloudplatform.</p>
-          </article>
+        <ul class="skills">
+          <li class="glass"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><h3>Microsoft Teams</h3><p>Vergaderen, chatten en bellen op één plek.</p></li>
+          <li class="glass"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg><h3>Direct Routing</h3><p>Je eigen telefonie, gekoppeld aan Teams.</p></li>
+          <li class="glass"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg><h3>Microsoft 365</h3><p>De werkplek die je mensen elke dag gebruiken.</p></li>
+          <li class="glass"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg><h3>Microsoft Azure</h3><p>Beheer van het cloudplatform.</p></li>
+        </ul>
       </div>
     </section>
 
-    <section class="section path-section" id="calling">
+    <section class="screen calling" id="calling">
       <div class="container">
-        <div class="section-head">
-          <h2 class="section-title">Zo komt een gesprek in Teams binnen</h2>
-          <p class="section-sub">Direct Routing in vier stappen, van het telefoonnet tot je headset.</p>
-        </div>
+        <h2>Zo komt een gesprek <em>in Teams binnen</em></h2>
+        <p class="sub">Direct Routing in vier stappen.</p>
         <ol class="path">
           <li><span class="node"><svg class="icon" aria-hidden="true"><use href="#i-tower"/></svg></span><h3>Telefoonnet</h3><p>Je provider levert de nummers en de gesprekken.</p></li>
           <li><span class="node"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><h3>Session border controller</h3><p>Verbindt je provider met Teams en beveiligt het verkeer.</p></li>
@@ -137,103 +110,66 @@
       </div>
     </section>
 
-    <section class="section" id="help">
+    <section class="screen help" id="help">
       <div class="container">
-        <div class="section-head">
-          <h2 class="section-title">Herken je een van deze vragen?</h2>
-          <span class="todo">Voorstel: Dennis moet deze onderwerpen nog bevestigen</span>
-        </div>
-        <div class="help-grid">
-          <article class="card help-card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
-            <div><h3>“We willen bellen via Teams. Waar beginnen we?”</h3><p>Bij je huidige nummers, contracten en belstromen. Die bepalen welke manier van bellen past.</p></div>
-          </article>
-          <article class="card help-card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg></span>
-            <div><h3>“Kunnen we onze huidige telefonieprovider houden?”</h3><p>Vaak wel. Met Direct Routing koppel je een bestaande provider aan Teams.</p></div>
-          </article>
-          <article class="card help-card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span>
-            <div><h3>“Is onze Microsoft 365 goed ingericht?”</h3><p>Een blik op de huidige inrichting laat zien wat klopt en wat als eerste aandacht nodig heeft.</p></div>
-          </article>
-          <article class="card help-card">
-            <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg></span>
-            <div><h3>“Wie houdt onze Azure-omgeving op orde?”</h3><p>Duidelijk beheer van gebruikers, toegang en resources houdt het overzichtelijk.</p></div>
-          </article>
+        <h2>Herken je een van <em>deze vragen?</em></h2>
+        <div class="faq">
+          <details name="faq" open>
+            <summary>We willen bellen via Teams. Waar beginnen we?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Bij je huidige nummers, contracten en belstromen. Die bepalen welke manier van bellen past.</p>
+          </details>
+          <details name="faq">
+            <summary>Kunnen we onze huidige telefonieprovider houden?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Vaak wel. Met Direct Routing koppel je een bestaande provider aan Teams.</p>
+          </details>
+          <details name="faq">
+            <summary>Is onze Microsoft 365 goed ingericht?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Een blik op de huidige inrichting laat zien wat klopt en wat als eerste aandacht nodig heeft.</p>
+          </details>
+          <details name="faq">
+            <summary>Wie houdt onze Azure-omgeving op orde?<span class="plus" aria-hidden="true"></span></summary>
+            <p>Duidelijk beheer van gebruikers, toegang en resources houdt het overzichtelijk.</p>
+          </details>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="experience">
-      <div class="container split">
-        <div class="split-head">
-          <h2 class="section-title">Ervaring in IT</h2>
-          <p class="section-sub">Van servicedesk naar consultancy, sinds 2021.</p>
-          <span class="todo">Nog toevoegen: een of twee zinnen per functie</span>
-          <a href="https://www.linkedin.com/in/dennis-uithol-a80426146/" class="btn btn-outline" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span> Volledig profiel op LinkedIn</a>
-        </div>
+    <section class="screen experience" id="experience">
+      <div class="container">
+        <h2>Gegroeid <em>in de IT</em></h2>
         <ol class="jobs">
-          <li class="job job-current">
-            <span class="job-period">mrt 2023 – heden</span>
-            <div><h3>Technical Consultant</h3><p>Rapid Circle</p></div>
-          </li>
-          <li class="job">
-            <span class="job-period">nov 2021 – feb 2023</span>
-            <div><h3>Technical Consultant Unified Communications</h3><p>Missing Piece</p></div>
-          </li>
-          <li class="job">
-            <span class="job-period">jan 2021 – nov 2021</span>
-            <div><h3>Servicedesk Consultant</h3><p>Missing Piece</p></div>
-          </li>
+          <li class="glass"><span class="period">jan 2021 – nov 2021</span><h3>Servicedesk Consultant</h3><p>Missing Piece</p></li>
+          <li class="glass"><span class="period">nov 2021 – feb 2023</span><h3>Technical Consultant Unified Communications</h3><p>Missing Piece</p></li>
+          <li class="glass now"><span class="period">mrt 2023 – heden</span><h3>Technical Consultant</h3><p>Rapid Circle</p></li>
         </ol>
       </div>
     </section>
 
-    <section class="section draft-only" id="recommendations">
+    <section class="screen certs" id="certifications">
       <div class="container">
-        <div class="section-head"><h2 class="section-title">Wat collega’s zeggen</h2></div>
-        <div class="placeholder">
-          <span class="todo">Nog leeg</span>
-          <p>Dit blok verdwijnt uit de definitieve versie, tenzij Dennis aanbevelingen aanlevert.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="certifications">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title">Certificeringen</h2>
-          <span class="todo">Nog toevoegen: badges en verificatielinks</span>
-        </div>
-        <div class="certs">
-          <div class="cert-main">
-            <span class="cert-icon"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg></span>
-            <div><p>Microsoft Certified</p><h3>Azure Administrator Associate</h3></div>
-          </div>
+        <h2>Gecertificeerd <em>en bereikbaar</em></h2>
+        <div class="cert-grid">
+          <div class="cert-main"><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg><div><p>Microsoft Certified</p><h3>Azure Administrator Associate</h3></div></div>
           <ul class="cert-list">
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><h3>Direct Routing – Live Platform for Microsoft Teams Fundamentals</h3></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><h3>Live Platform for Sales Fundamentals</h3></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><h3>2025 Voca Sales Certification</h3></li>
-            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><h3>2025 Core Solutions Sales Certification</h3></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Direct Routing – Live Platform for Microsoft Teams Fundamentals</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Live Platform for Sales Fundamentals</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>2025 Voca Sales Certification</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>2025 Core Solutions Sales Certification</li>
           </ul>
         </div>
-        <div class="contact-card">
-          <div>
-            <h2>Een vraag over Teams of bellen?</h2>
-            <p>Stuur me een bericht op LinkedIn.</p>
-          </div>
-          <a href="https://www.linkedin.com/in/dennis-uithol-a80426146/" class="btn btn-light" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span> Stuur een bericht</a>
+        <div class="contact glass">
+          <h3>Een vraag over Teams of bellen?</h3>
+          <a href="https://www.linkedin.com/in/dennis-uithol-a80426146/" class="btn btn-primary" target="_blank" rel="noopener noreferrer"><span class="in" aria-hidden="true">in</span> Stuur een bericht</a>
         </div>
+        <footer>© <span id="year">2026</span> Dennis Uithol</footer>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p>© <span id="year">2026</span> Dennis Uithol</p>
-      <a href="https://www.linkedin.com/in/dennis-uithol-a80426146/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    </div>
-  </footer>
-  <script src="../assets/js/main.js?v=20261222"></script>
+  <nav class="dots" id="dots" aria-label="Schermen">
+    <a href="#top" aria-label="Start"></a><a href="#about" aria-label="Over mij"></a><a href="#calling" aria-label="Direct Routing"></a><a href="#help" aria-label="Vragen"></a><a href="#experience" aria-label="Ervaring"></a><a href="#certifications" aria-label="Certificeringen"></a>
+  </nav>
+  <button class="next" id="next" type="button" aria-label="Volgend scherm"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></button>
+  <script src="../assets/js/main.js?v=20261222c"></script>
 </body>
 </html>
